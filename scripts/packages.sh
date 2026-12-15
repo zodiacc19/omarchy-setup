@@ -19,7 +19,6 @@ RESET="\e[0m"
 # Lista de pacotes oficiais (pacman)
 PACMAN_PKGS=(
   # Fontes
-  inter-font
 
   # Shells
   fish
@@ -58,7 +57,7 @@ PACMAN_PKGS=(
   rustscan
   openbsd-netcat
   exploitdb
-  metasploit
+  # metasploit
   sqlmap
   whois
   hydra
@@ -68,9 +67,10 @@ PACMAN_PKGS=(
   # Comunicação
   discord
   telegram-desktop
+  ladybird-bin
 
   # Bancos de dados
-  postgresql
+  # postgresql
 
   # Áudio / Vídeo
   vlc
