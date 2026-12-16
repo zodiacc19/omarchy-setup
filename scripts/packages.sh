@@ -44,6 +44,7 @@ PACMAN_PKGS=(
   zed
   typescript
   neovim
+  cursor-bin
 
   # Containers / DevOps
   docker
@@ -94,6 +95,8 @@ PACMAN_PKGS=(
 
   # IA
   openai-codex
+  opencode
+  obsidian
 )
 
 # Lista de pacotes do AUR
