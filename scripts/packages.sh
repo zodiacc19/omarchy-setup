@@ -18,7 +18,15 @@ RESET="\e[0m"
 
 # Lista de pacotes oficiais (pacman)
 PACMAN_PKGS=(
-  # Fontes
+  # Omarchy
+  omacut
+  fantasi
+  aether
+  omawrite
+  hype
+  signed
+  monologue
+
 
   # Shells
   fish
@@ -29,7 +37,6 @@ PACMAN_PKGS=(
   less
   zoxide
   starship
-  ghostty
 
   # Desenvolvimento / Programação
   jdk-openjdk
@@ -43,8 +50,6 @@ PACMAN_PKGS=(
   npm
   zed
   typescript
-  neovim
-  cursor-bin
 
   # Containers / DevOps
   docker
