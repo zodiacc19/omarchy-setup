@@ -26,7 +26,7 @@ PACMAN_PKGS=(
   hype
   signed
   monologue
-
+  obsidian
 
   # Shells
   fish
@@ -101,7 +101,7 @@ PACMAN_PKGS=(
   # IA
   openai-codex
   opencode
-  obsidian
+  grok-build-bin
 )
 
 # Lista de pacotes do AUR
