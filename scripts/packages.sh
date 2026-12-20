@@ -27,6 +27,7 @@ PACMAN_PKGS=(
   signed
   monologue
   obsidian
+  brave-origin-bin
 
   # Shells
   fish
