@@ -43,6 +43,7 @@ PACMAN_PKGS=(
   rust
   rust-src
   rust-analyzer
+  github-cli
   go
   gopls
   nodejs
