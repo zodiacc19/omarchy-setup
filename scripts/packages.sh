@@ -75,8 +75,7 @@ PACMAN_PKGS=(
   # Comunicação
   discord
   telegram-desktop
-  ladybird-bin
-
+  
   # Bancos de dados
   # postgresql
 
