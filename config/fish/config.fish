@@ -33,8 +33,17 @@ if status is-interactive
     alias lla="eza --icons -lah"
     alias lt="eza --icons --tree"
 
-    # SEToolkit
-    alias setoolkit="sudo setoolkit"
+    # Instalar NVChad
+    alias install-nvchad="rm -rf ~/.config/nvim && rm -rf ~/.local/state/nvim  && rm -rf ~/.local/share/nvim && git clone https://github.com/NvChad/starter ~/.config/nvim"
+
+    # Instalar LazyVim
+    alias install-lazyvim="omarchy-nvim-refresh"
+
+    # Instalar AstroNvim
+    alias install-astronvim="rm -rf ~/.config/nvim && rm -rf ~/.local/state/nvim  && rm -rf ~/.local/share/nvim && git clone https://github.com/AstroNvim/template ~/.config/nvim"
+
+    # Instalar LunarVim
+    alias install-lunarvim="rm -rf ~/.config/nvim && rm -rf ~/.local/state/nvim  && rm -rf ~/.local/share/nvim && git clone https://github.com/lunarvim/lunarvim ~/.config/nvim"
 
     # Metasploit
     alias msf="msfdb start && msfconsole"
