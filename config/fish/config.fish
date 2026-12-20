@@ -45,9 +45,6 @@ if status is-interactive
     # Instalar LunarVim
     alias install-lunarvim="rm -rf ~/.config/nvim && rm -rf ~/.local/state/nvim  && rm -rf ~/.local/share/nvim && git clone https://github.com/lunarvim/lunarvim ~/.config/nvim"
 
-    # Metasploit
-    alias msf="msfdb start && msfconsole"
-
     # Limpar histórico
     alias hc="history clear"
 
