@@ -6,7 +6,9 @@ sudo systemctl start docker.service && \
 sudo systemctl enable docker.service && \
 sudo systemctl start firewalld.service && \
 sudo systemctl enable firewalld.service && \
-sudo usermod -aG wireshark $USER
+sudo usermod -aG wireshark $USER && \
+omarchy theme install https://github.com/thmoee/omarchy-vesper-theme && \
+omarchy plugin add https://github.com/Braudel-S/omarchy-lock-clock.git --enable
 
 ------------------------------------------------------------------------------------------------------------------------
 
