@@ -66,7 +66,6 @@ PACMAN_PKGS=(
   rustscan
   openbsd-netcat
   exploitdb
-  # metasploit
   sqlmap
   whois
   hydra
@@ -76,9 +75,6 @@ PACMAN_PKGS=(
   # Comunicação
   discord
   telegram-desktop
-  
-  # Bancos de dados
-  # postgresql
 
   # Áudio / Vídeo
   vlc
@@ -103,7 +99,7 @@ PACMAN_PKGS=(
   # IA
   openai-codex
   opencode
-  grok-build-bin
+  grok-cli
 )
 
 # Lista de pacotes do AUR
