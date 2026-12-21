@@ -28,6 +28,7 @@ PACMAN_PKGS=(
   monologue
   obsidian
   brave-origin-bin
+  omacalc
 
   # Shells
   fish
