@@ -48,9 +48,6 @@ PACMAN_PKGS=(
   github-cli
   go
   gopls
-  nodejs
-  nvm
-  npm
   zed
   typescript
 
